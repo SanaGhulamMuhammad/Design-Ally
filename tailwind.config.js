@@ -31,6 +31,7 @@ sans: ['Inter', 'sans-serif'],
       }
     },
   },
+  
   animation: {
         marquee: 'marquee 20s linear infinite',
       },

@@ -100,8 +100,8 @@ export default function ContactUs() {
   };
 
   return (
-    <section className="py-20 px-[10%] bg-[#0b0b0b] text-white min-h-screen">
-      <div className="max-w-[1200px] mx-auto">
+    <section className="min-h-screen bg-[#0b0b0b] text-white flex items-center justify-center px-[10%] py-20">
+      <div className="max-w-[1200px] mx-auto w-full mt-16">
         
         {/* Hero Section */}
         <div className="mb-32">

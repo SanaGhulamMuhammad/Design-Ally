@@ -8,6 +8,7 @@ export default function Navbar() {
     { name: 'Home', path: '/' },
     { name: 'About', path: '/about' },
     { name: 'Expertise', path: '/expertise' },
+    { name: 'Packages', path: '/packages' },
     { name: 'Blogs', path: '/blogs' },
     { name: 'Contact', path: '/contact' }
   ];

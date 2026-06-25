@@ -51,7 +51,7 @@ export default function ExpertiseIntro() {
   ];
 
   return (
-    <section className="panel relative h-screen bg-[#080808] text-white flex flex-col justify-center px-[10%] overflow-hidden">
+    <section className="panel relative h-screen bg-[#080808] text-white px-[10%] overflow-hidden pt-52">
       
       {/* Floating Background Dots - More dots with better visibility */}
       {[...Array(50)].map((_, i) => (
@@ -71,7 +71,7 @@ export default function ExpertiseIntro() {
       ))}
 
       {/* Main Content */}
-      <div ref={titleRef} className="max-w-[1000px] z-10">
+      <div ref={titleRef} className="max-w-[1000px] z-10 relative">
         <h1 className="text-[5vw] leading-[1.1] tracking-tighter font-light mb-6">
           We don't just build, <br />
           <span className="font-serif opacity-60">we engineer growth</span> through <br />

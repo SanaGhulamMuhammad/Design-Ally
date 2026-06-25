@@ -8,6 +8,7 @@ import ScrollToTop from './components/common/ScrollToTop'; // Path check kar lei
 import HomePage from './pages/HomePage';
 import AboutPage from './pages/AboutPage';
 import ExpertisePage from './pages/ExpertisePage';
+import PackagesPage from './pages/PackagesPage';
 import BlogPage from './pages/BlogPage';
 import ContactPage from './pages/ContactPage';
 
@@ -64,6 +65,7 @@ export default function App() {
           <Route path="/" element={<HomePage />} />
           <Route path="/about" element={<AboutPage />} />
           <Route path="/expertise" element={<ExpertisePage />} />
+           <Route path="/packages" element={<PackagesPage />} />
                 <Route path="/blogs" element={<BlogPage />} />
                
              
