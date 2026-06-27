@@ -1,6 +1,6 @@
 export default function PackagesIntro() {
   return (
-    <section className="relative min-h-[80vh] flex items-center justify-center py-20 text-center overflow-hidden">
+    <section className="relative min-h-[100vh] flex items-center justify-center py-20 text-center overflow-hidden">
       {/* Background gradient glow effect */}
       <div className="absolute inset-0 bg-gradient-to-b from-purple-900/20 via-transparent to-transparent pointer-events-none" />
       
